@@ -1,15 +1,14 @@
 <template>
-  <img alt="Vue logo" src="./assets/logo.png">
-  <HelloWorld msg="Welcome to Your Vue.js App"/>
+  <CasinoView/>
 </template>
 
 <script>
 import HelloWorld from './components/HelloWorld.vue'
-
+import CasinoView from './views/CasinoView.vue';
 export default {
   name: 'App',
   components: {
-    HelloWorld
+    HelloWorld, CasinoView
   }
 }
 </script>
